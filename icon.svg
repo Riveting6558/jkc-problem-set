@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<rect width="128" height="128" rx="26" fill="#b3122d"/>
+<g fill="#fff" transform="translate(64 66) rotate(-25)"><path d="M-7 12V-44Q-6 -52 5 -56L7 12Z"/><rect x="-5" y="4" width="10" height="20"/><circle cy="35" r="13" fill="none" stroke="#fff" stroke-width="9"/></g>
+<g fill="#fdd9c3" transform="translate(64 66) rotate(25)"><path d="M7 12V-44Q6 -52 -5 -56L-7 12Z"/><rect x="-5" y="4" width="10" height="20"/><circle cy="35" r="13" fill="none" stroke="#fdd9c3" stroke-width="9"/></g>
+<circle cx="64" cy="66" r="4.5" fill="#b3122d"/>
+</svg>
